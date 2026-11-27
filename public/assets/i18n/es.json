@@ -1,0 +1,574 @@
+{
+  "brand": "Seguros Brasil",
+  "common": {
+    "search": "Buscar",
+    "noResults": "No se encontraron resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "showing": "Mostrando {{from}}–{{to}} de {{total}}",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "details": "Detalles",
+    "viewAll": "Ver todos",
+    "seeMore": "Saber más",
+    "perMonth": "/mes",
+    "perYear": "/año",
+    "theme": "Tema"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "quote": "Cotización",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "getQuote": "Cotizar",
+    "dashboard": "Panel"
+  },
+  "appNav": {
+    "main": "Operación",
+    "management": "Gestión",
+    "preferences": "Preferencias",
+    "dashboard": "Panel",
+    "policies": "Pólizas",
+    "quotes": "Cotizaciones",
+    "claims": "Siniestros",
+    "clients": "Asegurados",
+    "finance": "Finanzas",
+    "settings": "Configuración",
+    "collapse": "Contraer menú",
+    "logout": "Salir",
+    "searchPlaceholder": "Buscar póliza, asegurado, siniestro...",
+    "notifications": "Notificaciones",
+    "ctaTitle": "Embudo de ventas",
+    "ctaDesc": "Sigue tus cotizaciones",
+    "ctaAction": "Abrir pipeline"
+  },
+  "notifications": {
+    "newQuote": "Nueva cotización de {{name}}",
+    "claimUpdate": "Siniestro {{name}} actualizado",
+    "renewal": "Renovación próxima: {{name}}",
+    "ago_min": "Hace {{count}} min",
+    "ago_hour": "Hace {{count}} h"
+  },
+  "footer": {
+    "tagline": "Protección a tu medida para ti, tu familia y tu patrimonio — con atención humana y digital.",
+    "legal": "Seguros Brasil Corredora de Seguros Ltda. Reg. 12.345.678/0001-90 · SUSEP 204-1.",
+    "rights": "Todos los derechos reservados.",
+    "productsTitle": "Productos",
+    "companyTitle": "Empresa",
+    "privacy": "Privacidad",
+    "docs": "Documentación",
+    "help": "Ayuda"
+  },
+  "products": {
+    "pageTitle": "Nuestros seguros",
+    "pageSubtitle": "Elige la protección ideal para cada momento de tu vida.",
+    "fromLabel": "Desde",
+    "viewDetails": "Ver detalles",
+    "coveragesTitle": "Coberturas",
+    "coveragesSubtitle": "Lo que incluye tu protección.",
+    "benefitsTitle": "Beneficios",
+    "faqTitle": "Preguntas frecuentes",
+    "upTo": "hasta",
+    "included": "Incluido",
+    "quoteCta": "Cotizar",
+    "ctaTitle": "¿Listo para protegerte?",
+    "ctaSubtitle": "Cotiza en minutos, sin compromiso.",
+    "names": {
+      "auto": "Seguro de Auto",
+      "vida": "Seguro de Vida",
+      "residencial": "Seguro de Hogar",
+      "saude": "Seguro de Salud",
+      "viagem": "Seguro de Viaje"
+    },
+    "short": {
+      "auto": "Protección completa para tu vehículo ante colisión, robo y terceros.",
+      "vida": "Tranquilidad financiera para los que amas, con amplia cobertura.",
+      "residencial": "Tu hogar protegido ante incendio, robo y daños eléctricos.",
+      "saude": "Atención médica y hospitalaria cuando más lo necesitas.",
+      "viagem": "Viaja sin preocupaciones con asistencia médica en todo el mundo."
+    },
+    "long": {
+      "auto": "Cobertura integral para colisión, robo, hurto y daños a terceros, con asistencia 24h y auto de cortesía.",
+      "vida": "Indemnización por muerte e invalidez, con coberturas adicionales por enfermedades graves y asistencia funeraria.",
+      "residencial": "Protege tu inmueble y tus bienes ante incendio, robo, daños eléctricos y por agua, con responsabilidad civil.",
+      "saude": "Plan con red de prestadores, consultas, exámenes, internaciones y cobertura dental.",
+      "viagem": "Asistencia médica internacional, equipaje, cancelación de viaje y retraso de vuelo."
+    },
+    "coverages": {
+      "collision": "Colisión y vuelco",
+      "theft": "Robo y hurto",
+      "thirdParty": "Daños a terceros",
+      "glass": "Cristales y faros",
+      "roadside": "Asistencia 24h",
+      "death": "Muerte por cualquier causa",
+      "disability": "Invalidez permanente",
+      "seriousIllness": "Enfermedades graves",
+      "funeral": "Asistencia funeraria",
+      "fire": "Incendio y explosión",
+      "electrical": "Daños eléctricos",
+      "water": "Daños por agua",
+      "civilLiability": "Responsabilidad civil",
+      "consultations": "Consultas médicas",
+      "hospital": "Internación hospitalaria",
+      "exams": "Exámenes y diagnósticos",
+      "dental": "Cobertura dental",
+      "medical": "Asistencia médica",
+      "baggage": "Pérdida de equipaje",
+      "cancellation": "Cancelación de viaje",
+      "delay": "Retraso de vuelo"
+    },
+    "benefits": {
+      "auto": [
+        { "title": "Asistencia 24 horas", "desc": "Grúa, cerrajero y combustible en todo el país." },
+        { "title": "Auto de cortesía", "desc": "Hasta 15 días de auto de cortesía en caso de siniestro." },
+        { "title": "Red de talleres", "desc": "Talleres asociados con garantía de servicio." },
+        { "title": "App de gestión", "desc": "Sigue tu póliza y abre siniestros desde el móvil." }
+      ],
+      "vida": [
+        { "title": "Sin carencia por accidentes", "desc": "Cobertura inmediata para eventos accidentales." },
+        { "title": "Anticipo por enfermedad grave", "desc": "Recibe parte de la indemnización en vida." },
+        { "title": "Asistencia funeraria", "desc": "Apoyo completo a la familia en el momento difícil." },
+        { "title": "Capital flexible", "desc": "Ajusta el capital asegurado a tus necesidades." }
+      ],
+      "residencial": [
+        { "title": "Asistencia en el hogar", "desc": "Plomero, electricista y cerrajero incluidos." },
+        { "title": "Cobertura para alquiler", "desc": "Protección también para inmuebles alquilados." },
+        { "title": "Bienes en cualquier lugar", "desc": "Cobertura para objetos dentro y fuera de casa." },
+        { "title": "Contratación digital", "desc": "Sin inspección previa para la mayoría de los inmuebles." }
+      ],
+      "saude": [
+        { "title": "Red nacional", "desc": "Miles de médicos y hospitales acreditados." },
+        { "title": "Telemedicina", "desc": "Consultas en línea 24h sin costo adicional." },
+        { "title": "Reembolso ágil", "desc": "Solicita y sigue reembolsos desde la app." },
+        { "title": "Sin copago", "desc": "Planes con y sin copago disponibles." }
+      ],
+      "viagem": [
+        { "title": "Cobertura mundial", "desc": "Válido para destinos en Brasil y el exterior." },
+        { "title": "Atención multilingüe", "desc": "Central de apoyo 24h en tu idioma." },
+        { "title": "Compatible con Schengen", "desc": "Cumple los requisitos de visa europea." },
+        { "title": "Contratación por día", "desc": "Paga solo por los días de tu viaje." }
+      ]
+    },
+    "faq": {
+      "auto": [
+        { "q": "¿Cubre a terceros?", "a": "Sí, cubrimos daños materiales y corporales a terceros según el capital contratado." },
+        { "q": "¿Puedo elegir el taller?", "a": "Puedes usar la red o tu taller preferido mediante presupuesto." },
+        { "q": "¿Cómo funciona el auto de cortesía?", "a": "Ofrecemos auto de cortesía por hasta 15 días en siniestros cubiertos." },
+        { "q": "¿El deducible es obligatorio?", "a": "Se aplica a algunos siniestros como colisión. El robo total suele no tenerlo." }
+      ],
+      "vida": [
+        { "q": "¿Hay carencia?", "a": "Los eventos accidentales tienen cobertura inmediata; las enfermedades siguen la carencia de la póliza." },
+        { "q": "¿Quién recibe la indemnización?", "a": "Los beneficiarios que indiques al contratar." },
+        { "q": "¿Puedo cambiar el capital?", "a": "Sí, el capital asegurado puede ajustarse en la renovación." },
+        { "q": "¿Cubre el suicidio?", "a": "Sí, tras el período legal de carencia de 2 años." }
+      ],
+      "residencial": [
+        { "q": "¿Cubre inmueble alquilado?", "a": "Sí, hay coberturas específicas para inquilinos y propietarios." },
+        { "q": "¿Necesito inspección?", "a": "La mayoría de los inmuebles se contrata sin inspección previa." },
+        { "q": "¿Incluye daños eléctricos?", "a": "Sí, según el límite contratado para esa cobertura." },
+        { "q": "¿La asistencia es 24h?", "a": "Sí, con plomero, electricista y cerrajero." }
+      ],
+      "saude": [
+        { "q": "¿Tiene carencia?", "a": "Las carencias siguen la regulación y varían según el procedimiento." },
+        { "q": "¿Puedo incluir dependientes?", "a": "Sí, puedes incluir cónyuge e hijos en el plan." },
+        { "q": "¿Cubre telemedicina?", "a": "Sí, las consultas en línea 24h están incluidas." },
+        { "q": "¿Cómo funciona el reembolso?", "a": "Solicítalo en la app y sigue el estado en tiempo real." }
+      ],
+      "viagem": [
+        { "q": "¿Vale para el exterior?", "a": "Sí, ofrecemos cobertura mundial, incluidos países Schengen." },
+        { "q": "¿Cubre pérdida de equipaje?", "a": "Sí, según el límite contratado." },
+        { "q": "¿Puedo contratar por días?", "a": "Sí, el premio se calcula por días de viaje." },
+        { "q": "¿Hay cobertura para COVID-19?", "a": "Sí, los gastos médicos relacionados están cubiertos." }
+      ]
+    }
+  },
+  "home": {
+    "badge": "Más de 250 mil clientes protegidos",
+    "heroTitle": "Protección completa para lo que te importa",
+    "heroSubtitle": "Seguros de auto, vida, hogar, salud y viaje con cotización rápida, precio justo y atención de verdad.",
+    "ctaQuote": "Cotiza ahora",
+    "ctaProducts": "Ver productos",
+    "trust1": "Sin letra pequeña",
+    "trust2": "Cancelación fácil",
+    "cardTitle": "Mi protección",
+    "cardSubtitle": "5 productos disponibles",
+    "cardActive": "Activo",
+    "productsTitle": "Seguros para cada necesidad",
+    "productsSubtitle": "Elige la protección ideal y cotiza en minutos.",
+    "whyTitle": "Por qué elegirnos",
+    "why": {
+      "coverage": { "title": "Coberturas amplias", "desc": "Protección que cubre lo que realmente importa, sin sorpresas." },
+      "fast": { "title": "Cotización en minutos", "desc": "Simula y contrata 100% en línea, sin trámites." },
+      "support": { "title": "Atención 24h", "desc": "Soporte humano cuando lo necesites, todos los días." },
+      "price": { "title": "Precio justo", "desc": "Paga solo por lo que tiene sentido para tu perfil." }
+    },
+    "stats": {
+      "clients": "Clientes protegidos",
+      "insured": "En capital asegurado",
+      "claims": "Siniestros aprobados",
+      "rating": "Valoración de clientes"
+    },
+    "testimonialsTitle": "Lo que dicen nuestros clientes",
+    "testimonials": {
+      "t1": "Coticé el seguro del auto en minutos y la atención fue excelente. ¡Muy recomendable!",
+      "t2": "Tuve un siniestro y me sorprendió la rapidez. Todo resuelto por la app, sin dolores de cabeza.",
+      "t3": "El seguro de vida le dio tranquilidad a mi familia. Vale cada centavo."
+    },
+    "ctaTitle": "Empieza a protegerte hoy",
+    "ctaSubtitle": "Obtén una cotización gratis y sin compromiso. Toma menos de 2 minutos."
+  },
+  "quote": {
+    "title": "Haz tu cotización",
+    "subtitle": "Responde algunas preguntas y ve una estimación al instante.",
+    "productLabel": "Tipo de seguro",
+    "ageLabel": "Edad del asegurado",
+    "insuredLabel": {
+      "auto": "Valor del vehículo (R$)",
+      "vida": "Capital asegurado (R$)",
+      "residencial": "Valor del inmueble (R$)",
+      "saude": "Capital de internación (R$)",
+      "viagem": "Cobertura médica (R$)"
+    },
+    "tierLabel": "Plan de cobertura",
+    "tiers": {
+      "basico": "Básico",
+      "intermediario": "Intermedio",
+      "completo": "Completo"
+    },
+    "nameLabel": "Tu nombre",
+    "namePlaceholder": "Nombre completo",
+    "emailLabel": "Correo",
+    "computeCta": "Calcular estimación",
+    "estimateLabel": "Prima estimada",
+    "orYear": "o {{value}} al año",
+    "disclaimer": "Esta es una estimación simulada. El valor final depende del análisis de perfil y de las coberturas elegidas.",
+    "saveCta": "Quiero contratar",
+    "talkCta": "Hablar con un corredor",
+    "emptyResult": "Completa los datos y haz clic en calcular para ver tu estimación.",
+    "anonymousLead": "Lead del sitio",
+    "savedToast": "¡Cotización registrada! Un corredor se pondrá en contacto."
+  },
+  "about": {
+    "title": "Sobre Seguros Brasil",
+    "subtitle": "Más de una década protegiendo lo que importa a miles de familias y empresas.",
+    "stats": {
+      "founded": "Fundada en",
+      "clients": "Clientes",
+      "team": "Colaboradores",
+      "states": "Estados atendidos"
+    },
+    "missionTitle": "Nuestra misión",
+    "missionBody": "Democratizar el acceso a seguros de calidad, con transparencia, precio justo y una atención que realmente resuelve.",
+    "visionTitle": "Nuestra visión",
+    "visionBody": "Ser la corredora digital más confiable de Brasil, uniendo tecnología y cuidado humano en cada interacción.",
+    "valuesTitle": "Nuestros valores",
+    "values": {
+      "trust": { "title": "Confianza", "desc": "Relaciones transparentes y compromiso con cada cliente." },
+      "care": { "title": "Cuidado", "desc": "Atención humana en todo momento, especialmente en los difíciles." },
+      "agility": { "title": "Agilidad", "desc": "Procesos simples y digitales, del presupuesto al siniestro." }
+    }
+  },
+  "contact": {
+    "title": "Habla con nosotros",
+    "subtitle": "Resuelve dudas, pide una cotización o registra un siniestro. Aquí estamos.",
+    "channels": {
+      "phone": "Teléfono",
+      "email": "Correo",
+      "address": "Dirección"
+    },
+    "name": "Nombre",
+    "email": "Correo",
+    "subject": "Asunto",
+    "subjects": {
+      "quote": "Cotización",
+      "claim": "Siniestro",
+      "support": "Soporte",
+      "other": "Otro"
+    },
+    "message": "Mensaje",
+    "messagePlaceholder": "¿Cómo podemos ayudarte?",
+    "send": "Enviar mensaje",
+    "sentToast": "¡Mensaje enviado! Te responderemos pronto.",
+    "errors": {
+      "name": "Ingresa tu nombre",
+      "email": "Correo inválido",
+      "message": "Escribe al menos 10 caracteres"
+    }
+  },
+  "auth": {
+    "loginTitle": "Acceder al panel",
+    "loginSubtitle": "Entra para gestionar pólizas, cotizaciones y siniestros.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Regístrate para empezar a usar el panel del corredor.",
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre completo",
+    "email": "Correo",
+    "password": "Contraseña",
+    "remember": "Mantener sesión",
+    "forgot": "Olvidé mi contraseña",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando...",
+    "registerCta": "Crear cuenta",
+    "registering": "Creando...",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "terms": "He leído y acepto los términos de uso y la política de privacidad.",
+    "mustAccept": "Debes aceptar los términos.",
+    "loginError": "No se pudo entrar. Verifica los datos.",
+    "registerError": "No se pudo completar el registro.",
+    "loginSuccess": "¡Bienvenido de nuevo!",
+    "registerSuccess": "¡Cuenta creada con éxito!",
+    "demoTitle": "Cuenta demo",
+    "demoHint": "Cualquier correo y contraseña también funcionan."
+  },
+  "filters": {
+    "searchPlaceholder": "Buscar por número o asegurado...",
+    "allProducts": "Todos los productos",
+    "allStatuses": "Todos los estados",
+    "clear": "Limpiar"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Visión general de la cartera, siniestros y renovaciones.",
+    "kpi": {
+      "activePolicies": "Pólizas activas",
+      "premium": "Prima en cartera",
+      "openClaims": "Siniestros abiertos",
+      "openClaimsHint": "En espera de análisis",
+      "renewals": "Renovaciones próximas",
+      "renewalsHint": "Próximos 45 días"
+    },
+    "premiumChartTitle": "Prima emitida vs siniestros pagados",
+    "premiumWritten": "Prima emitida",
+    "claimsPaid": "Siniestros pagados",
+    "byProductTitle": "Prima por producto",
+    "lossRatioTitle": "Siniestralidad",
+    "lossRatio": "Siniestralidad",
+    "lossHealthy": "Siniestralidad saludable",
+    "lossWatch": "Atención a la siniestralidad",
+    "lossHigh": "Siniestralidad elevada",
+    "renewalsTitle": "Renovaciones próximas",
+    "portfolioTitle": "Cartera por producto",
+    "recentTitle": "Pólizas recientes",
+    "inDays": "en {{count}} días",
+    "noRenewals": "Sin renovaciones en los próximos días."
+  },
+  "policies": {
+    "title": "Pólizas",
+    "subtitle": "Gestiona todas las pólizas de la cartera.",
+    "columns": {
+      "number": "Póliza",
+      "client": "Asegurado",
+      "product": "Producto",
+      "premium": "Prima",
+      "validity": "Vigente hasta",
+      "status": "Estado"
+    },
+    "statuses": {
+      "ativa": "Activa",
+      "pendente": "Pendiente",
+      "vencida": "Vencida",
+      "cancelada": "Cancelada"
+    },
+    "detail": {
+      "insured": "Capital asegurado",
+      "start": "Inicio de vigencia",
+      "end": "Fin de vigencia",
+      "installments": "Cuotas",
+      "installment": "Cuota {{n}}",
+      "claims": "Siniestros vinculados"
+    },
+    "activate": "Reactivar póliza",
+    "cancel": "Cancelar póliza",
+    "activatedToast": "Póliza reactivada.",
+    "cancelledToast": "Póliza cancelada."
+  },
+  "quotes": {
+    "title": "Cotizaciones",
+    "subtitle": "Sigue el embudo de ventas y convierte cotizaciones en pólizas.",
+    "new": "Nueva cotización",
+    "newModalTitle": "Nueva cotización",
+    "convert": "Convertir en póliza",
+    "convertTitle": "Convertir cotización",
+    "convertConfirm": "Convertir",
+    "convertBody": "¿Convertir la cotización de {{name}} ({{product}}, {{premium}}/año) en una póliza activa?",
+    "convertedToast": "¡Póliza {{number}} creada con éxito!",
+    "createdToast": "Cotización creada.",
+    "create": "Crear cotización",
+    "moved": "Cotización movida a {{stage}}.",
+    "dropHere": "Arrastra cotizaciones aquí",
+    "autoEstimate": "Calcular prima automáticamente",
+    "stages": {
+      "nova": "Nueva",
+      "enviada": "Enviada",
+      "aceita": "Aceptada",
+      "recusada": "Rechazada"
+    },
+    "fields": {
+      "name": "Nombre del lead",
+      "email": "Correo",
+      "product": "Producto",
+      "stage": "Etapa",
+      "insured": "Capital asegurado (R$)",
+      "premium": "Prima estimada (R$/año)"
+    },
+    "errors": {
+      "name": "Ingresa el nombre",
+      "premium": "Ingresa la prima",
+      "insured": "Ingresa el capital"
+    }
+  },
+  "claims": {
+    "title": "Siniestros",
+    "subtitle": "Sigue y da curso a los siniestros abiertos.",
+    "columns": {
+      "number": "Siniestro",
+      "client": "Asegurado",
+      "product": "Producto",
+      "type": "Tipo",
+      "amount": "Valor",
+      "date": "Fecha",
+      "status": "Estado"
+    },
+    "statuses": {
+      "aberto": "Abierto",
+      "analise": "En análisis",
+      "aprovado": "Aprobado",
+      "negado": "Negado",
+      "pago": "Pagado"
+    },
+    "types": {
+      "collision": "Colisión",
+      "theft": "Robo/Hurto",
+      "glass": "Cristales",
+      "thirdParty": "Daños a terceros",
+      "seriousIllness": "Enfermedad grave",
+      "disability": "Invalidez",
+      "funeral": "Asistencia funeraria",
+      "fire": "Incendio",
+      "water": "Daños por agua",
+      "electrical": "Daños eléctricos",
+      "hospital": "Internación",
+      "exams": "Exámenes",
+      "medical": "Asistencia médica"
+    },
+    "timeline": {
+      "registrado": "Siniestro registrado",
+      "aberto": "Abierto",
+      "analise": "En análisis",
+      "aprovado": "Aprobado",
+      "negado": "Negado",
+      "pago": "Indemnización pagada"
+    },
+    "actions": {
+      "analise": "Enviar a análisis",
+      "aprovado": "Aprobar",
+      "negado": "Negar",
+      "pago": "Pagar indemnización"
+    },
+    "detail": {
+      "policy": "Póliza",
+      "product": "Producto",
+      "documents": "Documentos",
+      "timeline": "Historial"
+    },
+    "statusUpdated": "Estado actualizado a {{status}}."
+  },
+  "clients": {
+    "title": "Asegurados",
+    "subtitle": "Base de clientes persona física y jurídica.",
+    "columns": {
+      "name": "Nombre",
+      "kind": "Tipo",
+      "email": "Correo",
+      "location": "Ciudad",
+      "policies": "Pólizas"
+    },
+    "kinds": {
+      "pf": "Persona física",
+      "pj": "Persona jurídica"
+    },
+    "detail": {
+      "phone": "Teléfono",
+      "since": "Cliente desde",
+      "policies": "Pólizas",
+      "claims": "Siniestros",
+      "noPolicies": "Sin pólizas registradas.",
+      "noClaims": "Sin siniestros registrados."
+    }
+  },
+  "finance": {
+    "title": "Finanzas",
+    "subtitle": "Primas, cuotas y comisiones de la cartera.",
+    "kpi": {
+      "received": "Primas recibidas",
+      "pending": "Por recibir",
+      "overdue": "En mora",
+      "commissions": "Comisiones"
+    },
+    "tabs": {
+      "premiums": "Primas",
+      "commissions": "Comisiones"
+    },
+    "columns": {
+      "policy": "Póliza",
+      "client": "Asegurado",
+      "date": "Vencimiento",
+      "amount": "Valor",
+      "status": "Estado"
+    },
+    "statuses": {
+      "pago": "Pagado",
+      "pendente": "Pendiente",
+      "atrasado": "En mora"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona tu perfil, la corredora y las preferencias.",
+    "savedToast": "Cambios guardados.",
+    "tabs": {
+      "profile": "Perfil",
+      "brokerage": "Corredora",
+      "products": "Productos",
+      "notifications": "Notificaciones"
+    },
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Cargo",
+      "language": "Idioma",
+      "darkMode": "Modo oscuro",
+      "darkModeHint": "Alterna el tema de la interfaz."
+    },
+    "brokerage": {
+      "name": "Nombre de la corredora",
+      "susep": "Registro SUSEP",
+      "phone": "Teléfono de atención"
+    },
+    "products": {
+      "hint": "Activa los productos que tu corredora comercializa."
+    },
+    "notifications": {
+      "newQuotes": { "title": "Nuevas cotizaciones", "desc": "Recibe avisos cuando un lead solicite una cotización." },
+      "claimUpdates": { "title": "Actualizaciones de siniestro", "desc": "Sigue los cambios de estado de los siniestros." },
+      "renewals": { "title": "Renovaciones", "desc": "Recordatorios de pólizas próximas a vencer." },
+      "marketing": { "title": "Novedades y ofertas", "desc": "Comunicados y campañas de la corredora." }
+    }
+  },
+  "cookie": {
+    "title": "Privacidad y cookies",
+    "desc": "Usamos cookies para mejorar tu experiencia.",
+    "policy": "Saber más",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "subtitle": "La dirección que intentaste abrir no existe o fue movida.",
+    "home": "Ir al inicio",
+    "dashboard": "Ir al panel"
+  }
+}

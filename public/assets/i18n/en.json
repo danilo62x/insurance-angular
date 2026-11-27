@@ -1,0 +1,574 @@
+{
+  "brand": "Seguros Brasil",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "showing": "Showing {{from}}–{{to}} of {{total}}",
+    "save": "Save",
+    "cancel": "Cancel",
+    "details": "Details",
+    "viewAll": "View all",
+    "seeMore": "Learn more",
+    "perMonth": "/mo",
+    "perYear": "/yr",
+    "theme": "Theme"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "quote": "Quote",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "getQuote": "Get a quote",
+    "dashboard": "Dashboard"
+  },
+  "appNav": {
+    "main": "Operations",
+    "management": "Management",
+    "preferences": "Preferences",
+    "dashboard": "Dashboard",
+    "policies": "Policies",
+    "quotes": "Quotes",
+    "claims": "Claims",
+    "clients": "Insureds",
+    "finance": "Finance",
+    "settings": "Settings",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "searchPlaceholder": "Search policy, insured, claim...",
+    "notifications": "Notifications",
+    "ctaTitle": "Sales funnel",
+    "ctaDesc": "Track your quotes",
+    "ctaAction": "Open pipeline"
+  },
+  "notifications": {
+    "newQuote": "New quote from {{name}}",
+    "claimUpdate": "Claim {{name}} updated",
+    "renewal": "Upcoming renewal: {{name}}",
+    "ago_min": "{{count}} min ago",
+    "ago_hour": "{{count}}h ago"
+  },
+  "footer": {
+    "tagline": "Tailored protection for you, your family and your assets — with human and digital service.",
+    "legal": "Seguros Brasil Insurance Broker Ltd. Reg. 12.345.678/0001-90 · SUSEP 204-1.",
+    "rights": "All rights reserved.",
+    "productsTitle": "Products",
+    "companyTitle": "Company",
+    "privacy": "Privacy",
+    "docs": "Docs",
+    "help": "Help"
+  },
+  "products": {
+    "pageTitle": "Our insurance",
+    "pageSubtitle": "Choose the right protection for every moment of your life.",
+    "fromLabel": "From",
+    "viewDetails": "View details",
+    "coveragesTitle": "Coverages",
+    "coveragesSubtitle": "What's included in your protection.",
+    "benefitsTitle": "Benefits",
+    "faqTitle": "Frequently asked questions",
+    "upTo": "up to",
+    "included": "Included",
+    "quoteCta": "Get a quote",
+    "ctaTitle": "Ready to protect yourself?",
+    "ctaSubtitle": "Get a quote in minutes, no strings attached.",
+    "names": {
+      "auto": "Auto Insurance",
+      "vida": "Life Insurance",
+      "residencial": "Home Insurance",
+      "saude": "Health Insurance",
+      "viagem": "Travel Insurance"
+    },
+    "short": {
+      "auto": "Full protection for your vehicle against collision, theft and third parties.",
+      "vida": "Financial peace of mind for your loved ones, with broad coverage.",
+      "residencial": "Your home protected against fire, theft and electrical damage.",
+      "saude": "Medical and hospital care when you need it most.",
+      "viagem": "Travel worry-free with medical assistance worldwide."
+    },
+    "long": {
+      "auto": "Comprehensive coverage for collision, theft and third-party damage, with 24/7 roadside assistance and a courtesy car.",
+      "vida": "Compensation for death and disability, with add-ons for critical illness and funeral assistance.",
+      "residencial": "Protect your property and belongings against fire, theft, electrical and water damage, with civil liability.",
+      "saude": "Plan with a network of providers, consultations, exams, hospital stays and dental coverage.",
+      "viagem": "International medical assistance, baggage, trip cancellation and flight delay."
+    },
+    "coverages": {
+      "collision": "Collision and rollover",
+      "theft": "Theft and robbery",
+      "thirdParty": "Third-party damage",
+      "glass": "Glass and headlights",
+      "roadside": "24/7 assistance",
+      "death": "Death by any cause",
+      "disability": "Permanent disability",
+      "seriousIllness": "Critical illness",
+      "funeral": "Funeral assistance",
+      "fire": "Fire and explosion",
+      "electrical": "Electrical damage",
+      "water": "Water damage",
+      "civilLiability": "Civil liability",
+      "consultations": "Medical consultations",
+      "hospital": "Hospital stay",
+      "exams": "Exams and diagnostics",
+      "dental": "Dental coverage",
+      "medical": "Medical assistance",
+      "baggage": "Lost baggage",
+      "cancellation": "Trip cancellation",
+      "delay": "Flight delay"
+    },
+    "benefits": {
+      "auto": [
+        { "title": "24-hour assistance", "desc": "Towing, locksmith and fuel delivery nationwide." },
+        { "title": "Courtesy car", "desc": "Up to 15 days of a courtesy car in case of a claim." },
+        { "title": "Repair network", "desc": "Partner shops with service warranty." },
+        { "title": "Management app", "desc": "Track your policy and file claims from your phone." }
+      ],
+      "vida": [
+        { "title": "No waiting for accidents", "desc": "Immediate coverage for accidental events." },
+        { "title": "Critical illness advance", "desc": "Receive part of the benefit while still living." },
+        { "title": "Funeral assistance", "desc": "Full support to the family in hard times." },
+        { "title": "Flexible capital", "desc": "Adjust the insured capital to your needs." }
+      ],
+      "residencial": [
+        { "title": "Home assistance", "desc": "Plumber, electrician and locksmith included." },
+        { "title": "Rental coverage", "desc": "Protection for rented properties too." },
+        { "title": "Belongings anywhere", "desc": "Coverage for items inside and outside the home." },
+        { "title": "Digital signup", "desc": "No prior inspection for most properties." }
+      ],
+      "saude": [
+        { "title": "National network", "desc": "Thousands of accredited doctors and hospitals." },
+        { "title": "Telemedicine", "desc": "24/7 online consultations at no extra cost." },
+        { "title": "Fast reimbursement", "desc": "Request and track reimbursements in the app." },
+        { "title": "No co-payment", "desc": "Plans with and without co-payment available." }
+      ],
+      "viagem": [
+        { "title": "Worldwide coverage", "desc": "Valid for destinations in Brazil and abroad." },
+        { "title": "Multilingual support", "desc": "24/7 support center in your language." },
+        { "title": "Schengen compliant", "desc": "Meets European visa requirements." },
+        { "title": "Pay per day", "desc": "Pay only for your travel days." }
+      ]
+    },
+    "faq": {
+      "auto": [
+        { "q": "Does it cover third parties?", "a": "Yes, we cover material and bodily damage to third parties up to the contracted capital." },
+        { "q": "Can I choose the repair shop?", "a": "You may use the network or your preferred shop upon a quote." },
+        { "q": "How does the courtesy car work?", "a": "We provide a courtesy car for up to 15 days on covered claims." },
+        { "q": "Is the deductible mandatory?", "a": "A deductible applies to some claims like collision. Total theft usually has none." }
+      ],
+      "vida": [
+        { "q": "Is there a waiting period?", "a": "Accidental events are covered immediately; illnesses follow the policy waiting period." },
+        { "q": "Who receives the benefit?", "a": "The beneficiaries you name at signup." },
+        { "q": "Can I change the capital?", "a": "Yes, the insured capital can be adjusted at renewal." },
+        { "q": "Does it cover suicide?", "a": "Yes, after the legal 2-year waiting period." }
+      ],
+      "residencial": [
+        { "q": "Does it cover rented homes?", "a": "Yes, there are specific coverages for tenants and owners." },
+        { "q": "Do I need an inspection?", "a": "Most properties are signed up with no prior inspection." },
+        { "q": "Is electrical damage included?", "a": "Yes, up to the contracted limit for that coverage." },
+        { "q": "Is assistance 24/7?", "a": "Yes, with plumber, electrician and locksmith services." }
+      ],
+      "saude": [
+        { "q": "Is there a waiting period?", "a": "Waiting periods follow regulation and vary by procedure type." },
+        { "q": "Can I add dependents?", "a": "Yes, you can add spouse and children to the plan." },
+        { "q": "Does it cover telemedicine?", "a": "Yes, 24/7 online consultations are included." },
+        { "q": "How does reimbursement work?", "a": "Request via the app and track the status in real time." }
+      ],
+      "viagem": [
+        { "q": "Is it valid abroad?", "a": "Yes, we offer worldwide coverage, including Schengen countries." },
+        { "q": "Does it cover lost baggage?", "a": "Yes, up to the contracted limit." },
+        { "q": "Can I buy it per day?", "a": "Yes, the premium is calculated by travel days." },
+        { "q": "Is there COVID-19 coverage?", "a": "Yes, related medical expenses are covered." }
+      ]
+    }
+  },
+  "home": {
+    "badge": "Over 250k protected customers",
+    "heroTitle": "Complete protection for what matters to you",
+    "heroSubtitle": "Auto, life, home, health and travel insurance with fast quotes, fair pricing and real service.",
+    "ctaQuote": "Get a quote",
+    "ctaProducts": "View products",
+    "trust1": "No fine print",
+    "trust2": "Easy cancellation",
+    "cardTitle": "My protection",
+    "cardSubtitle": "5 products available",
+    "cardActive": "Active",
+    "productsTitle": "Insurance for every need",
+    "productsSubtitle": "Pick the right protection and quote in minutes.",
+    "whyTitle": "Why choose us",
+    "why": {
+      "coverage": { "title": "Broad coverage", "desc": "Protection that covers what truly matters, no surprises." },
+      "fast": { "title": "Quote in minutes", "desc": "Simulate and buy 100% online, no bureaucracy." },
+      "support": { "title": "24/7 support", "desc": "Human support whenever you need, every day." },
+      "price": { "title": "Fair price", "desc": "Pay only for what makes sense for your profile." }
+    },
+    "stats": {
+      "clients": "Protected customers",
+      "insured": "In insured capital",
+      "claims": "Approved claims",
+      "rating": "Customer rating"
+    },
+    "testimonialsTitle": "What our customers say",
+    "testimonials": {
+      "t1": "I quoted my car insurance in minutes and the service was excellent. Highly recommend!",
+      "t2": "I had a claim and was surprised by how fast it was. All resolved in the app, no headaches.",
+      "t3": "Life insurance brought peace of mind to my family. Worth every penny."
+    },
+    "ctaTitle": "Start protecting yourself today",
+    "ctaSubtitle": "Get a free, no-obligation quote. It takes less than 2 minutes."
+  },
+  "quote": {
+    "title": "Get your quote",
+    "subtitle": "Answer a few questions and see an estimate right away.",
+    "productLabel": "Insurance type",
+    "ageLabel": "Insured's age",
+    "insuredLabel": {
+      "auto": "Vehicle value (R$)",
+      "vida": "Insured capital (R$)",
+      "residencial": "Property value (R$)",
+      "saude": "Hospital capital (R$)",
+      "viagem": "Medical coverage (R$)"
+    },
+    "tierLabel": "Coverage plan",
+    "tiers": {
+      "basico": "Basic",
+      "intermediario": "Standard",
+      "completo": "Complete"
+    },
+    "nameLabel": "Your name",
+    "namePlaceholder": "Full name",
+    "emailLabel": "Email",
+    "computeCta": "Calculate estimate",
+    "estimateLabel": "Estimated premium",
+    "orYear": "or {{value}} per year",
+    "disclaimer": "This is a simulated estimate. The final value depends on profile analysis and chosen coverages.",
+    "saveCta": "I want to buy",
+    "talkCta": "Talk to a broker",
+    "emptyResult": "Fill in the data and click calculate to see your estimate.",
+    "anonymousLead": "Website lead",
+    "savedToast": "Quote saved! A broker will reach out."
+  },
+  "about": {
+    "title": "About Seguros Brasil",
+    "subtitle": "For over a decade protecting what matters to thousands of families and businesses.",
+    "stats": {
+      "founded": "Founded in",
+      "clients": "Customers",
+      "team": "Employees",
+      "states": "States served"
+    },
+    "missionTitle": "Our mission",
+    "missionBody": "To democratize access to quality insurance, with transparency, fair pricing and service that truly solves.",
+    "visionTitle": "Our vision",
+    "visionBody": "To be Brazil's most trusted digital broker, uniting technology and human care in every interaction.",
+    "valuesTitle": "Our values",
+    "values": {
+      "trust": { "title": "Trust", "desc": "Transparent relationships and commitment to every customer." },
+      "care": { "title": "Care", "desc": "Human service at all times, especially the hard ones." },
+      "agility": { "title": "Agility", "desc": "Simple, digital processes from quote to claim." }
+    }
+  },
+  "contact": {
+    "title": "Talk to us",
+    "subtitle": "Ask questions, request a quote or file a claim. We're here.",
+    "channels": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address"
+    },
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "subjects": {
+      "quote": "Quote",
+      "claim": "Claim",
+      "support": "Support",
+      "other": "Other"
+    },
+    "message": "Message",
+    "messagePlaceholder": "How can we help?",
+    "send": "Send message",
+    "sentToast": "Message sent! We'll get back to you soon.",
+    "errors": {
+      "name": "Enter your name",
+      "email": "Invalid email",
+      "message": "Write at least 10 characters"
+    }
+  },
+  "auth": {
+    "loginTitle": "Access panel",
+    "loginSubtitle": "Sign in to manage policies, quotes and claims.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Sign up to start using the broker panel.",
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Keep me signed in",
+    "forgot": "Forgot password",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in...",
+    "registerCta": "Create account",
+    "registering": "Creating...",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "terms": "I have read and accept the terms of use and privacy policy.",
+    "mustAccept": "You must accept the terms.",
+    "loginError": "Couldn't sign in. Check your details.",
+    "registerError": "Couldn't complete the registration.",
+    "loginSuccess": "Welcome back!",
+    "registerSuccess": "Account created successfully!",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password also work."
+  },
+  "filters": {
+    "searchPlaceholder": "Search by number or insured...",
+    "allProducts": "All products",
+    "allStatuses": "All statuses",
+    "clear": "Clear"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your book, claims and renewals.",
+    "kpi": {
+      "activePolicies": "Active policies",
+      "premium": "Premium in book",
+      "openClaims": "Open claims",
+      "openClaimsHint": "Awaiting review",
+      "renewals": "Upcoming renewals",
+      "renewalsHint": "Next 45 days"
+    },
+    "premiumChartTitle": "Premium written vs claims paid",
+    "premiumWritten": "Premium written",
+    "claimsPaid": "Claims paid",
+    "byProductTitle": "Premium by product",
+    "lossRatioTitle": "Loss ratio",
+    "lossRatio": "Loss ratio",
+    "lossHealthy": "Healthy loss ratio",
+    "lossWatch": "Watch the loss ratio",
+    "lossHigh": "High loss ratio",
+    "renewalsTitle": "Upcoming renewals",
+    "portfolioTitle": "Book by product",
+    "recentTitle": "Recent policies",
+    "inDays": "in {{count}} days",
+    "noRenewals": "No renewals in the coming days."
+  },
+  "policies": {
+    "title": "Policies",
+    "subtitle": "Manage all policies in your book.",
+    "columns": {
+      "number": "Policy",
+      "client": "Insured",
+      "product": "Product",
+      "premium": "Premium",
+      "validity": "Valid until",
+      "status": "Status"
+    },
+    "statuses": {
+      "ativa": "Active",
+      "pendente": "Pending",
+      "vencida": "Expired",
+      "cancelada": "Cancelled"
+    },
+    "detail": {
+      "insured": "Insured capital",
+      "start": "Coverage start",
+      "end": "Coverage end",
+      "installments": "Installments",
+      "installment": "Installment {{n}}",
+      "claims": "Linked claims"
+    },
+    "activate": "Reactivate policy",
+    "cancel": "Cancel policy",
+    "activatedToast": "Policy reactivated.",
+    "cancelledToast": "Policy cancelled."
+  },
+  "quotes": {
+    "title": "Quotes",
+    "subtitle": "Track the sales funnel and convert quotes into policies.",
+    "new": "New quote",
+    "newModalTitle": "New quote",
+    "convert": "Convert to policy",
+    "convertTitle": "Convert quote",
+    "convertConfirm": "Convert",
+    "convertBody": "Convert {{name}}'s quote ({{product}}, {{premium}}/yr) into an active policy?",
+    "convertedToast": "Policy {{number}} created successfully!",
+    "createdToast": "Quote created.",
+    "create": "Create quote",
+    "moved": "Quote moved to {{stage}}.",
+    "dropHere": "Drag quotes here",
+    "autoEstimate": "Auto-calculate premium",
+    "stages": {
+      "nova": "New",
+      "enviada": "Sent",
+      "aceita": "Accepted",
+      "recusada": "Declined"
+    },
+    "fields": {
+      "name": "Lead name",
+      "email": "Email",
+      "product": "Product",
+      "stage": "Stage",
+      "insured": "Insured capital (R$)",
+      "premium": "Estimated premium (R$/yr)"
+    },
+    "errors": {
+      "name": "Enter the name",
+      "premium": "Enter the premium",
+      "insured": "Enter the capital"
+    }
+  },
+  "claims": {
+    "title": "Claims",
+    "subtitle": "Track and move open claims forward.",
+    "columns": {
+      "number": "Claim",
+      "client": "Insured",
+      "product": "Product",
+      "type": "Type",
+      "amount": "Amount",
+      "date": "Date",
+      "status": "Status"
+    },
+    "statuses": {
+      "aberto": "Open",
+      "analise": "Under review",
+      "aprovado": "Approved",
+      "negado": "Denied",
+      "pago": "Paid"
+    },
+    "types": {
+      "collision": "Collision",
+      "theft": "Theft/Robbery",
+      "glass": "Glass",
+      "thirdParty": "Third-party damage",
+      "seriousIllness": "Critical illness",
+      "disability": "Disability",
+      "funeral": "Funeral assistance",
+      "fire": "Fire",
+      "water": "Water damage",
+      "electrical": "Electrical damage",
+      "hospital": "Hospital stay",
+      "exams": "Exams",
+      "medical": "Medical assistance"
+    },
+    "timeline": {
+      "registrado": "Claim registered",
+      "aberto": "Opened",
+      "analise": "Under review",
+      "aprovado": "Approved",
+      "negado": "Denied",
+      "pago": "Benefit paid"
+    },
+    "actions": {
+      "analise": "Send to review",
+      "aprovado": "Approve",
+      "negado": "Deny",
+      "pago": "Pay benefit"
+    },
+    "detail": {
+      "policy": "Policy",
+      "product": "Product",
+      "documents": "Documents",
+      "timeline": "History"
+    },
+    "statusUpdated": "Status updated to {{status}}."
+  },
+  "clients": {
+    "title": "Insureds",
+    "subtitle": "Individual and business customer base.",
+    "columns": {
+      "name": "Name",
+      "kind": "Type",
+      "email": "Email",
+      "location": "City",
+      "policies": "Policies"
+    },
+    "kinds": {
+      "pf": "Individual",
+      "pj": "Business"
+    },
+    "detail": {
+      "phone": "Phone",
+      "since": "Customer since",
+      "policies": "Policies",
+      "claims": "Claims",
+      "noPolicies": "No policies registered.",
+      "noClaims": "No claims registered."
+    }
+  },
+  "finance": {
+    "title": "Finance",
+    "subtitle": "Premiums, installments and commissions.",
+    "kpi": {
+      "received": "Premiums received",
+      "pending": "To receive",
+      "overdue": "Overdue",
+      "commissions": "Commissions"
+    },
+    "tabs": {
+      "premiums": "Premiums",
+      "commissions": "Commissions"
+    },
+    "columns": {
+      "policy": "Policy",
+      "client": "Insured",
+      "date": "Due date",
+      "amount": "Amount",
+      "status": "Status"
+    },
+    "statuses": {
+      "pago": "Paid",
+      "pendente": "Pending",
+      "atrasado": "Overdue"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, brokerage and preferences.",
+    "savedToast": "Changes saved.",
+    "tabs": {
+      "profile": "Profile",
+      "brokerage": "Brokerage",
+      "products": "Products",
+      "notifications": "Notifications"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "language": "Language",
+      "darkMode": "Dark mode",
+      "darkModeHint": "Toggle the interface theme."
+    },
+    "brokerage": {
+      "name": "Brokerage name",
+      "susep": "SUSEP registration",
+      "phone": "Support phone"
+    },
+    "products": {
+      "hint": "Enable the products your brokerage sells."
+    },
+    "notifications": {
+      "newQuotes": { "title": "New quotes", "desc": "Get notified when a lead requests a quote." },
+      "claimUpdates": { "title": "Claim updates", "desc": "Track status changes on claims." },
+      "renewals": { "title": "Renewals", "desc": "Reminders for policies near expiry." },
+      "marketing": { "title": "News and offers", "desc": "Brokerage announcements and campaigns." }
+    }
+  },
+  "cookie": {
+    "title": "Privacy and cookies",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Learn more",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The address you tried to reach doesn't exist or was moved.",
+    "home": "Go home",
+    "dashboard": "Go to dashboard"
+  }
+}
